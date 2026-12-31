@@ -1,0 +1,17 @@
+redhorns-update 1
+platform=windows
+version=1.8.4
+date=2026-12-31
+url=https://github.com/redhorns-multimedia/Redhorns-mediaserver-updates/releases/download/windows-1.8.4/RedhornsMediaserver-1.8.4-x64.msi
+size=303136370
+sha256=cf0ec8caa92a9d1688c2a3c162d78d545ff21d98f4b732c3706d02a02f258bbd
+notes:
+- Aktualizacja z poziomu programu: gdy komputer ma internet, program sam sprawdza, czy jest nowa wersja. Pokazuje wtedy przycisk UPDATE na górnym pasku i raz na wersję okno z opisem zmian
+- Update now pyta o zapis show i zamyka program. Osobne okno pobiera aktualizację, instaluje ją z paskiem postępu i uruchamia nową wersję. Windows pyta przy tym o zgodę administratora
+- Podczas pokazu nic nie wyskakuje: gdy wyjścia są LIVE, trwa nagrywanie albo komputer jest Playerem lub Backupem, widać tylko przycisk
+- Zerwane pobieranie rusza dalej od tego samego miejsca. Gdy instalacja się nie uda, zostaje poprzednia wersja. Ustawienia i presety nie zmieniają się
+- Każda aktualizacja jest podpisana cyfrowo i sprawdzana przed instalacją
+- Settings → About: włączanie i wyłączanie sprawdzania oraz przycisk Check now
+- Tę wersję trzeba jeszcze zainstalować ręcznie. Następne program pobierze sam
+- Wszystkie komputery w klastrze muszą mieć tę samą wersję programu
+signature=+bCVAAHMQGELLquKDntA0dnUdwH3xzDVK3ejJ/H1AAk0I5QPvHe/tqifKmkhm6yBlbxQgCmUbxCucn5iCP94Xg==
