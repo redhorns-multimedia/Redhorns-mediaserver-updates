@@ -1,0 +1,26 @@
+redhorns-update 1
+platform=macos
+version=1.8.5
+date=2026-12-31
+url=https://github.com/redhorns-multimedia/Redhorns-mediaserver-updates/releases/download/macos-1.8.5/RedhornsMediaserver-1.8.5-macos-arm64.dmg
+size=79367664
+sha256=9fd00342a2bf1e9098c64354170426b6238ae7bac525061dfa93f7fd0f9ce509
+notes:
+## New
+- Virtual screen groups: put screens that are already in the show on one canvas and play one picture across them
+- A mapping for every column: the column switches the outputs to its mapping
+- DMX COLUMN: one DMX channel, MIDI controller or OSC message picks the column by its number
+- Links, timeline markers, OSC and Companion can switch the mapping (Companion module 1.6.2)
+- Cluster: the Producer sets what another computer works as, restarts the program there and updates it
+- Backup take-over commands: a Backup sends OSC, MIDI, Art-Net or sACN by itself when it takes the show over
+- The main computer comes back after a restart in step with its Backup and goes LIVE by itself
+- Updates from the program: File → Check for updates…, or the UPDATE button in the toolbar
+
+## Better
+- Several Backups for one Producer
+- Clear messages when a Backup takes over and when the main computer is back
+- NDI sources are also found when a network switch does not pass the search on
+
+## Fixed
+- The sound of films (H.264 and others) no longer clicks or drops out, also when the film loops
+signature=a6ICk0tevPQy854vtHDyVMkVCEB19iWppXrpJQid+odwi3GwCqbhvje7Ejwb+iMD169PeZBPJjZdUyy21+iy4A==
