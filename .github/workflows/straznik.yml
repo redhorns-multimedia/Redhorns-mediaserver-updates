@@ -1,0 +1,15 @@
+name: Site and installer check
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 * * * *"
+    - cron: "41 3 * * *"
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 sprawdz.py ${{ github.event.schedule != '17 * * * *' && '--pliki' || '' }}
