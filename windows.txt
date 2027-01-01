@@ -1,27 +1,22 @@
 redhorns-update 1
 platform=windows
-version=1.9.4
+version=1.9.6
 date=2027-01-01
-url=https://github.com/redhorns-multimedia/Redhorns-mediaserver-updates/releases/download/windows-1.9.4/RedhornsMediaserver-1.9.4-x64.msi
-size=305055235
-sha256=d0c96b1bd4b7d516c017e4cd5eb636ad6d7dddbb5bf34c931ba0ce0161d42b9f
+url=https://github.com/redhorns-multimedia/Redhorns-mediaserver-updates/releases/download/windows-1.9.6/RedhornsMediaserver-1.9.6-x64.msi
+size=305219075
+sha256=329f66702d179234912d18c5d4c9bb1f46bd5b7cedc29903e77987d6a4fcc90f
 notes:
-- Dźwięk: koniec trzasków przy zapętlaniu klipu i przy drobnych różnicach między zegarem karty dźwiękowej a obrazem
-- Klaster: otwarcie albo założenie show na głównym komputerze, który wrócił po awarii, nie gasi już Backupu prowadzącego pokaz. Na Playerach i Backupie poprzedni obraz może przez to zostać do ok. 2 sekund dłużej
-- Klaster: Backup, który po awarii wstał w kilka sekund, od razu dostaje show z głównego komputera
-- Klaster: klipy i timeline na wszystkich komputerach są teraz równo co do ułamka klatki. Małe przesunięcie znika samo w kilka do kilkunastu sekund, bez przeskoku, bo klip gra przez chwilę odrobinę szybciej albo wolniej (do 5%, a z dźwiękiem do 1%)
-- Klaster: po powrocie komputera do gry wyrównują się także bardzo krótkie pętle
-- Wszystkie komunikaty i pytania programu mają teraz ten sam wygląd i czcionkę. Kilka z nich otwierało się jako jasne okno systemowe
-- Gdy główny komputer wraca po awarii, przechodzi na slajd, na którym jest Backup; prezentacja na ekranie nie wraca już na początek. Wyjścia włącza dopiero na tym slajdzie
-- Ikony i znaki w oknach są z czcionek wbudowanych w program, tych samych co na macOS, więc wyglądają tak samo na każdym komputerze
-- Poprawione ucięte napisy w oknie SRT, w kalibracji projektora i w Settings → User
-- Prezentacje na komputerach bez PowerPointa: SYNC i Collect show zapisują obok prezentacji jej slajdy (plik …slides.pdf) i przesyłają je razem z nią. Komputer bez PowerPointa pokazuje je jako nieruchome slajdy, bez animacji i dźwięku
-- Pliki Keynote (.key) można dodać jako prezentację. Ich slajdy muszą powstać na Macu z Keynote, a Windows pokazuje je tak samo jako nieruchome slajdy
-- Klaster: zmiana slajdu dociera teraz także do Playerów (dotąd tylko do Backupu). Nieruchome slajdy idą za numerem slajdu z głównego komputera, więc animacje w PowerPoincie ich nie rozjeżdżają
-- Nieruchome slajdy: następny i poprzedni pomijają slajdy ukryte w PowerPoincie albo Keynote. Na ukryty można wejść, podając jego numer
-- Klaster: gdy prowadzi komputer z nieruchomymi slajdami, PowerPoint na drugim komputerze przechodzi po ok. 1 sekundzie na ten sam slajd
-- Podgląd w klastrze: po APPLY + TAKE Backup pokazuje od razu zmieniony klip. Wcześniej przez ok. 0,1 sekundy było widać jego stary wygląd
-- Podgląd: klip, który po APPLY trzymał stary obraz i został odpalony na nowo, gra dalej przy następnym APPLY + TAKE swojej kolumny. Wcześniej startował od początku
-- Klaster Windows z macOS: sprawdzony na dwóch komputerach w jednej sieci, w obie strony
+- Widok prezentera (P-VIEW): do prezentacji PowerPoint, PDF albo Keynote dodasz klip na monitor prezentera. Pokazuje bieżący i następny slajd, notatki, zegar i numer slajdu. Przycisk Add presenter view jest we właściwościach prezentacji i w menu kafelka
+- P-VIEW jest zwykłym klipem na dowolnej warstwie i sam idzie za slajdem swojej prezentacji. Przy PowerPoincie na żywo bieżący slajd pokazuje też kroki animacji, a następny slajd jest nieruchomym obrazem
+- Plakietki PPT, PDF, KEY i P-VIEW w tym samym kolorze pokazują, co do czego należy. Każda prezentacja sama dostaje inny kolor, można go zmienić ręcznie. Kropka oznacza prezentację, którą steruje pilot
+- Pola P-VIEW można wyłączać, przesuwać i skalować myszą albo liczbami w procentach. Tłem jest kolor, gradient albo obraz, a SYNC i Collect show kopiują też ten obraz
+- Presety układu P-VIEW: cztery gotowe i własne, preset dla nowych P-VIEW oraz użycie presetu na kilku klipach naraz
+- Usunięcie prezentacji usuwa też jej P-VIEW, a jedno Ctrl+Z przywraca wszystko
+- Notatki pochodzą z plików PowerPoint. Notatki z Keynote nie są jeszcze pokazywane
+- PowerPoint na żywo: slajd nie ma już czarnych, zaokrąglonych rogów na wyjściu (Windows 11)
+- Klaster: gdy główny komputer wraca po awarii ze starszą wersją show, Backup nie gasi już prezentacji, która w tej wersji ma inny tryb (na żywo albo nieruchome slajdy)
+- PowerPoint na żywo: zapisanie slajdów prezentacji (SYNC, Collect show, nowy P-VIEW) nie zamyka już jej pokazu, otwartego w tym samym czasie
+- P-VIEW w klastrze: sprawdzony na dwóch komputerach, Windows i macOS, w obie strony
+- Show z P-VIEW otwarte w starszej wersji programu pokazuje w tym miejscu pusty klip. Zapisanie go w starszej wersji usuwa P-VIEW
 - Wszystkie komputery w klastrze muszą mieć tę samą wersję programu
-signature=GNTyW0xYPPjLaJ9bJNPkOAmABL7pZ40KgA5jg+NEMbl6vocMYD/fGtXIBerauV0aNsXq/VRnQavoGXVzogXnrQ==
+signature=gGdD4F2+65bt3idTPyikaEZFcm9WNaAlemdRiF45mFMcmOcaJibWE/PVLo1LAuq6Tcv7S2/i+TrK0rrLX048Wg==
