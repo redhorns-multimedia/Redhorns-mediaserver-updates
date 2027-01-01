@@ -1,4 +1,67 @@
 redhorns-update 1
+platform=macos
+version=1.9.3
+date=2027-01-01
+url=https://github.com/redhorns-multimedia/Redhorns-mediaserver-updates/releases/download/macos-1.9.3/RedhornsMediaserver-1.9.3-macos-arm64.dmg
+size=79808841
+sha256=2ee1858c9799b4d0bdfcd3bf6a19ef6ccc524a8ae049030f89d45028395d8881
+notes:
+# Redhorns Mediaserver 1.9.3
+
+- Several MVR outputs: OUTPUT & MAPPING → MVR OUTPUT, the + button adds another one (up to 8). The tabs MVR1, MVR2… are at the top of the properties, and each MVR has its own display, streams, picture and clip times. There is one MVR by default; Delete removes the extra ones
+- Clip times of up to 4 layers on every MVR (the + Clip time button). Over the picture they are bars at the bottom, one above the other. Full screen: 2 one above the other, 3 side by side, 4 as 2×2
+- An MVR can open in a normal window (Window = Windowed) and go out through a Blackmagic card
+- The Outputs & mappings file saves all MVRs
+- All computers of a cluster need the same version
+
+# Redhorns Mediaserver 1.9.2
+
+- Outliner: the slices are now chosen on the clip (clip properties → Slices), not in the outliner. A clip takes all of them by default, and every clip can have its own
+- A clip has its own choice for every mapping. When a column switches the mapping, the clip uses the slices chosen for that mapping
+- An outline with Scaling = Custom follows the zoom, the size and the offset. Zoom is the size of the frame relative to the slice; width and height are the same size in pixels on every slice. The line keeps its width
+- In older shows the choice made in the outliner goes over to its clips
+- All computers of a cluster need the same version
+
+# Redhorns Mediaserver 1.9.1
+
+- 8K and 16K in one film: several processor threads now unpack large HAP and DXV frames at once. On our test Mac (M3 Pro) 8K at 60 fps and 16K at 30 fps play without losing a frame. Such a file needs a fast disk: about 1 to 2 GB/s for 8K, up to 3.5 GB/s for 16K DXV HQ
+- A badge with the codec (H.264, HEVC, ProRes…) on every film that is not HAP or DXV, in the playout and on the timeline. It goes away after the conversion
+- Films of 8K and more in another codec are not opened. The tile says CONVERT TO HAP / DXV, and after the conversion the clip plays at once, even when it is already on air. Wide LED strips of low height (7680×1080) play as before
+- Right-click a clip → Convert to HAP / DXV… opens the Media Manager with this file ticked
+- CHECK marks files that wait for conversion in red
+- All computers of a cluster need the same version
+
+# Redhorns Mediaserver 1.9.0
+
+- HAP and DXV are unpacked faster, with exactly the same picture: HAP about 1.5 to 3 times, DXV about 2 times, DXV HQ about 1.2 to 1.7 times
+- Damaged HAP files are refused more reliably
+
+# Redhorns Mediaserver 1.8.9
+
+- Small files: light copies of large films, made in the background and used only by the preview. By hand or automatically, with a disk limit (20 GB by default)
+- Listen: the preview on headphones with its own volume. Its sound never goes to the show, recordings, SDI or NDI. Choose the device in Preferences → Audio → PREVIEW (HEADPHONES)
+- The converter keeps the colours of HD files. Files converted earlier do not change; convert them again if needed
+- HD files with transparency (ProRes 4444 for example) play in the right colours, so they can look a little different than before
+
+# Redhorns Mediaserver 1.8.8
+
+- APPLY + TAKE: moves the changes to the show and starts what plays in the preview
+- The timeline can be played and scrubbed in the preview on its own. Its playhead is green there
+- The viewport shows the preview, the show or both (Preview / Show / Split)
+
+# Redhorns Mediaserver 1.8.7
+
+- PREVIEW mode: the show plays on while you prepare files, layers and effects on a copy that only the viewport shows
+- APPLY moves the changes to the show, DISCARD drops them
+- OSC, MIDI, DMX, web remote, the cue list, FTB, CLEAR ALL and LIVE / OFFLINE always act on the show. Outputs, mapping and screens are locked in the preview
+- When the graphics card is busy, the preview slows down, not the show
+
+# Redhorns Mediaserver 1.8.6
+
+- No more jumping horizontal bands with effects such as Auto Mask and Colorize
+- The log says which effects are on air, what the outputs do to the picture, and the size and refresh rate of every output that opens
+signature=5AqgL3FV908QVRe0GM5sc2XYTE/G1Sl/dBJ5KnZHg1jCzwLKR4mOxeBD6Xu7kwXHw0GGM9LnFfhUG2558tiBBA==
+redhorns-update 1
 platform=windows
 version=1.9.3
 date=2027-01-01
