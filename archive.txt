@@ -1,0 +1,60 @@
+redhorns-update 1
+platform=macos
+version=1.8.5
+date=2026-12-31
+url=https://github.com/redhorns-multimedia/Redhorns-mediaserver-updates/releases/download/macos-1.8.5/RedhornsMediaserver-1.8.5-macos-arm64.dmg
+size=79367664
+sha256=9fd00342a2bf1e9098c64354170426b6238ae7bac525061dfa93f7fd0f9ce509
+notes:
+## New
+- Virtual screen groups: put screens that are already in the show on one canvas and play one picture across them
+- A mapping for every column: the column switches the outputs to its mapping
+- DMX COLUMN: one DMX channel, MIDI controller or OSC message picks the column by its number
+- Links, timeline markers, OSC and Companion can switch the mapping (Companion module 1.6.2)
+- Cluster: the Producer sets what another computer works as, restarts the program there and updates it
+- Backup take-over commands: a Backup sends OSC, MIDI, Art-Net or sACN by itself when it takes the show over
+- The main computer comes back after a restart in step with its Backup and goes LIVE by itself
+- Updates from the program: File → Check for updates…, or the UPDATE button in the toolbar
+
+## Better
+- Several Backups for one Producer
+- Clear messages when a Backup takes over and when the main computer is back
+- NDI sources are also found when a network switch does not pass the search on
+
+## Fixed
+- The sound of films (H.264 and others) no longer clicks or drops out, also when the film loops
+signature=a6ICk0tevPQy854vtHDyVMkVCEB19iWppXrpJQid+odwi3GwCqbhvje7Ejwb+iMD169PeZBPJjZdUyy21+iy4A==
+redhorns-update 1
+platform=windows
+version=1.8.5
+date=2026-12-31
+url=https://github.com/redhorns-multimedia/Redhorns-mediaserver-updates/releases/download/windows-1.8.5/RedhornsMediaserver-1.8.5-x64.msi
+size=303719733
+sha256=2e2a914f09773e35d6570796790b0d9b2998e9f3ef48eaddffde8d7736b6df72
+notes:
+- Aktualizacja maszyn w sieci: Producer może zaktualizować inne komputery do swojej wersji, także te w trybie Standalone. Panel klastra ma przycisk Update przy każdej starszej maszynie i jeden wspólny dla wszystkich
+- Maszyna z tym samym systemem co Producer dostaje instalator od niego i nie potrzebuje internetu. Maszyna z innym systemem (Windows / macOS) pobiera swoją wersję z internetu
+- Instalator pobiera się, gdy program dalej gra. Potem program zamyka się, instaluje nową wersję i sam uruchamia. Producer widzi postęp, a przy błędzie powód
+- Przed aktualizacją Producer ostrzega, które maszyny są LIVE. Niezapisane show zostaje jako kopia
+- Instalator dodaje małą usługę Windows, dzięki której aktualizacja nie wymaga klikania zgody administratora. Usługa działa tylko podczas instalacji i przyjmuje wyłącznie nowsze, podpisane wersje programu
+- File → Check for updates…: sprawdzenie nowej wersji w dowolnej chwili
+- Backup ponawia otwarcie łącza, gdy jego port jest jeszcze zajęty przez zamykający się program
+- Komputer z wersją 1.8.4 lub starszą trzeba zaktualizować na miejscu. Zdalnie da się dopiero od 1.8.5
+signature=iEgXTzo+xQgZxW7w/O/74VtWzqMrxwZGklv589bJmkKtFIaPVAliFzSBU271ESouAUIvX0T4gGDiXwvBr89vgw==
+redhorns-update 1
+platform=windows
+version=1.8.4
+date=2026-12-31
+url=https://github.com/redhorns-multimedia/Redhorns-mediaserver-updates/releases/download/windows-1.8.4/RedhornsMediaserver-1.8.4-x64.msi
+size=303136370
+sha256=cf0ec8caa92a9d1688c2a3c162d78d545ff21d98f4b732c3706d02a02f258bbd
+notes:
+- Aktualizacja z poziomu programu: gdy komputer ma internet, program sam sprawdza, czy jest nowa wersja. Pokazuje wtedy przycisk UPDATE na górnym pasku i raz na wersję okno z opisem zmian
+- Update now pyta o zapis show i zamyka program. Osobne okno pobiera aktualizację, instaluje ją z paskiem postępu i uruchamia nową wersję. Windows pyta przy tym o zgodę administratora
+- Podczas pokazu nic nie wyskakuje: gdy wyjścia są LIVE, trwa nagrywanie albo komputer jest Playerem lub Backupem, widać tylko przycisk
+- Zerwane pobieranie rusza dalej od tego samego miejsca. Gdy instalacja się nie uda, zostaje poprzednia wersja. Ustawienia i presety nie zmieniają się
+- Każda aktualizacja jest podpisana cyfrowo i sprawdzana przed instalacją
+- Settings → About: włączanie i wyłączanie sprawdzania oraz przycisk Check now
+- Tę wersję trzeba jeszcze zainstalować ręcznie. Następne program pobierze sam
+- Wszystkie komputery w klastrze muszą mieć tę samą wersję programu
+signature=+bCVAAHMQGELLquKDntA0dnUdwH3xzDVK3ejJ/H1AAk0I5QPvHe/tqifKmkhm6yBlbxQgCmUbxCucn5iCP94Xg==
