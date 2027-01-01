@@ -65,22 +65,36 @@ def site():
         except Exception as e: say(False, f"site: {name or '/'}: {e}")
 
 
+def archive(files):
+    try: text = get(f"https://raw.githubusercontent.com/{REPO}/main/archive.txt")[2].replace(b"\r\n", b"\n")
+    except Exception as e: return say(False, f"archive: {e}")
+    texts = [b"redhorns-update 1\n" + x for x in (b"\n" + text).split(b"\nredhorns-update 1\n")[1:]]
+    say(len(texts) > 0, f"archive: {len(texts)} versions")
+    for t in texts: check(t, None, files, "archive: ")
+
+
 def version(platform, files):
     try: text = get(f"https://raw.githubusercontent.com/{REPO}/main/{platform}.txt")[2].replace(b"\r\n", b"\n")
     except urllib.error.HTTPError as e:
         if e.code == 404 and platform == "macos": return print(f"--    {platform}: not published")
         return say(False, f"{platform}: {e}")
     except Exception as e: return say(False, f"{platform}: {e}")
+    check(text, platform, files)
+
+
+def check(text, platform, files, where=""):
+    name = where + (platform or "?")
     at = text.rfind(b"\nsignature=")
     try: ok = at > 0 and signed(text[:at + 1], text[at + 11:].strip())
     except Exception: ok = False
-    say(ok, f"{platform}: signature")
-    if not ok: return
+    if not ok: return say(False, f"{name}: signature")
     v = dict(l.split("=", 1) for l in text[:at + 1].decode().split("\nnotes:\n")[0].split("\n") if "=" in l)
-    say(v["platform"] == platform and v["url"].startswith(f"https://github.com/{REPO}/releases/download/"), f"{platform}: {v['version']}, address")
+    if platform: say(True, f"{name}: signature")
+    else: name = f"{where}{v['platform']} {v['version']}"
+    say((v["platform"] == platform if platform else v["platform"] in ("windows", "macos")) and v["url"].startswith(f"https://github.com/{REPO}/releases/download/"), f"{name}: {v['version']}, signature and address")
     if files:
-        try: sha, n, _ = get(v["url"], sink=True); say(sha == v["sha256"] and n == int(v["size"]), f"{platform}: file {n} bytes, {sha}")
-        except Exception as e: say(False, f"{platform}: file: {e}")
+        try: sha, n, _ = get(v["url"], sink=True); say(sha == v["sha256"] and n == int(v["size"]), f"{name}: file {n} bytes, {sha}")
+        except Exception as e: say(False, f"{name}: file: {e}")
 
 
 if "--zapisz" in sys.argv:
@@ -97,4 +111,5 @@ if "--zapisz" in sys.argv:
     print(len(rows), "entries"); sys.exit()
 site()
 for p in ("windows", "macos", "manual-en", "manual-pl"): version(p, "--pliki" in sys.argv)
+archive("--pliki" in sys.argv)
 if bad: sys.exit(f"{len(bad)} problem(s)")
