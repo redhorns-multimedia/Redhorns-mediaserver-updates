@@ -1,4 +1,26 @@
 redhorns-update 1
+platform=macos
+version=1.9.6
+date=2027-01-01
+url=https://github.com/redhorns-multimedia/Redhorns-mediaserver-updates/releases/download/macos-1.9.6/RedhornsMediaserver-1.9.6-macos-arm64.dmg
+size=81180720
+sha256=2bb8e178bd98edff03d34736d97a079f7cf15c13be38694869b97dc598e817f5
+notes:
+# Redhorns Mediaserver 1.9.6
+
+- New: Presenter View (P-VIEW), a clip for the speaker's monitor with the current slide, the next slide, the notes, a clock and the slide number. Add it from the Properties of a PowerPoint, Keynote or PDF clip: Add presenter view
+- The layout of a P-VIEW is free: move and resize its fields with the mouse or in the table, set font, colours and background (colour, gradient or picture), save your own presets
+- The presentation and its P-VIEW carry a badge in the same colour. Deleting, undoing and copying keep them together
+- P-VIEW in a cluster: every computer shows the same slide, notes and layout, also between macOS and Windows
+- PREVIEW: changes to a P-VIEW stay in the preview until TAKE
+- Cluster: a Backup that runs the show keeps the slides on air when the main computer comes back with an older save of the show
+- Keynote also opens PowerPoint and Keynote files that came from another computer, without the message that the file cannot be imported
+- Making slides no longer fails while Keynote presents the same file, and it never closes a presentation you have open in Keynote
+- On the Mac, notes come from PowerPoint files. Notes from Keynote files are not shown yet. Slides are still pictures, without animations and films
+- A show with a P-VIEW opened in an older version shows an empty clip in its place. Saving it there removes the P-VIEW
+- All computers of a cluster need the same version
+signature=cXZpZb1xFHAa2WeuuPq+qsGZsTn9Sz3bQgtsIjReVSC+zWDK5p8HpBlSiY1zJSve6gJAGbGkH40aTDr4GXy2vQ==
+redhorns-update 1
 platform=windows
 version=1.9.6
 date=2027-01-01
