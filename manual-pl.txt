@@ -1,10 +1,10 @@
 redhorns-update 1
 platform=manual-pl
-version=1.8.5
-date=2026-12-31
-url=https://github.com/redhorns-multimedia/Redhorns-mediaserver-updates/releases/download/manual-1.8.5/Redhorns_Mediaserver_1.8.5_Manual_PL.pdf
-size=25903529
-sha256=1de17097ad5284ed632c2c0a79b33fa0ecb5babf56078f6eb7c099e979e49753
+version=1.9.3
+date=2027-01-01
+url=https://github.com/redhorns-multimedia/Redhorns-mediaserver-updates/releases/download/manual-1.9.3/Redhorns_Mediaserver_1.9.3_Manual_PL.pdf
+size=27000682
+sha256=e788b2a9cf565dcb63dfcb305924eae04b152f59ecbf65b40d296dcaae02897c
 notes:
-The manual of Redhorns Mediaserver 1.8.5, in English and in Polish.
-signature=agit9xmHq7VG/KtCfLdwU4m25xwcRHOP8dIeVCWLII6j7eEhmZpTfi3ucwzv2szihSMrqm6e3Jay/Jc8Z2E+dQ==
+The manual of Redhorns Mediaserver 1.9.3, in English and in Polish.
+signature=bhRR/mlNRYXNKIj36Irn/gbeEfNWjR58rGAdurXWleSINiY7/HVhziexYWsE15sPTwundTulXzMhCYVJaIS5ag==
