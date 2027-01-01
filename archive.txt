@@ -1,30 +1,25 @@
 redhorns-update 1
-platform=windows
+platform=macos
 version=1.9.4
 date=2027-01-01
-url=https://github.com/redhorns-multimedia/Redhorns-mediaserver-updates/releases/download/windows-1.9.4/RedhornsMediaserver-1.9.4-x64.msi
-size=305055235
-sha256=d0c96b1bd4b7d516c017e4cd5eb636ad6d7dddbb5bf34c931ba0ce0161d42b9f
+url=https://github.com/redhorns-multimedia/Redhorns-mediaserver-updates/releases/download/macos-1.9.4/RedhornsMediaserver-1.9.4-macos-arm64.dmg
+size=81020320
+sha256=6e41413cf300adbc0ffd70247bfd714dcc69e91eb5db277995a7d6843524e955
 notes:
-- Dźwięk: koniec trzasków przy zapętlaniu klipu i przy drobnych różnicach między zegarem karty dźwiękowej a obrazem
-- Klaster: otwarcie albo założenie show na głównym komputerze, który wrócił po awarii, nie gasi już Backupu prowadzącego pokaz. Na Playerach i Backupie poprzedni obraz może przez to zostać do ok. 2 sekund dłużej
-- Klaster: Backup, który po awarii wstał w kilka sekund, od razu dostaje show z głównego komputera
-- Klaster: klipy i timeline na wszystkich komputerach są teraz równo co do ułamka klatki. Małe przesunięcie znika samo w kilka do kilkunastu sekund, bez przeskoku, bo klip gra przez chwilę odrobinę szybciej albo wolniej (do 5%, a z dźwiękiem do 1%)
-- Klaster: po powrocie komputera do gry wyrównują się także bardzo krótkie pętle
-- Wszystkie komunikaty i pytania programu mają teraz ten sam wygląd i czcionkę. Kilka z nich otwierało się jako jasne okno systemowe
-- Gdy główny komputer wraca po awarii, przechodzi na slajd, na którym jest Backup; prezentacja na ekranie nie wraca już na początek. Wyjścia włącza dopiero na tym slajdzie
-- Ikony i znaki w oknach są z czcionek wbudowanych w program, tych samych co na macOS, więc wyglądają tak samo na każdym komputerze
-- Poprawione ucięte napisy w oknie SRT, w kalibracji projektora i w Settings → User
-- Prezentacje na komputerach bez PowerPointa: SYNC i Collect show zapisują obok prezentacji jej slajdy (plik …slides.pdf) i przesyłają je razem z nią. Komputer bez PowerPointa pokazuje je jako nieruchome slajdy, bez animacji i dźwięku
-- Pliki Keynote (.key) można dodać jako prezentację. Ich slajdy muszą powstać na Macu z Keynote, a Windows pokazuje je tak samo jako nieruchome slajdy
-- Klaster: zmiana slajdu dociera teraz także do Playerów (dotąd tylko do Backupu). Nieruchome slajdy idą za numerem slajdu z głównego komputera, więc animacje w PowerPoincie ich nie rozjeżdżają
-- Nieruchome slajdy: następny i poprzedni pomijają slajdy ukryte w PowerPoincie albo Keynote. Na ukryty można wejść, podając jego numer
-- Klaster: gdy prowadzi komputer z nieruchomymi slajdami, PowerPoint na drugim komputerze przechodzi po ok. 1 sekundzie na ten sam slajd
-- Podgląd w klastrze: po APPLY + TAKE Backup pokazuje od razu zmieniony klip. Wcześniej przez ok. 0,1 sekundy było widać jego stary wygląd
-- Podgląd: klip, który po APPLY trzymał stary obraz i został odpalony na nowo, gra dalej przy następnym APPLY + TAKE swojej kolumny. Wcześniej startował od początku
-- Klaster Windows z macOS: sprawdzony na dwóch komputerach w jednej sieci, w obie strony
-- Wszystkie komputery w klastrze muszą mieć tę samą wersję programu
-signature=GNTyW0xYPPjLaJ9bJNPkOAmABL7pZ40KgA5jg+NEMbl6vocMYD/fGtXIBerauV0aNsXq/VRnQavoGXVzogXnrQ==
+# Redhorns Mediaserver 1.9.4
+
+- PowerPoint and Keynote files play as still slides. Keynote makes the slides in the background, as a PDF next to the file, so Keynote has to be installed on the Mac that makes them. Animations and films inside the slides do not play
+- SYNC and Collect show make missing slides and copy them, so the other computers need neither Keynote nor PowerPoint
+- Slides in a cluster: every computer shows the same slide. After a failure the main computer comes back on the slide the Backup shows, and only then goes LIVE
+- Hidden slides are skipped by next, previous, first and last. You can still go to one by its number
+- Cluster: opening a show on a main computer that came back after a failure no longer blacks out the Backup that runs the show
+- Cluster: small time differences between computers are evened out without a jump
+- Cluster: a Backup that has only just started gets the show right away
+- Cluster: answering the "Recover show" question on a Player or Backup no longer replaces the show it got from the main computer
+- PREVIEW: a clip that was changed with APPLY and then triggered again no longer starts from the beginning with the next APPLY + TAKE
+- The same fonts and symbols as on Windows
+- All computers of a cluster need the same version
+signature=t8C+QWi7jvdU9Grpv65sh18MrYC3C+8Kz3WSS9rX88aQbrrTOrvYFh1DgxwigosyRTf86gSwLVOHm+V2fLUtAg==
 redhorns-update 1
 platform=macos
 version=1.9.3
