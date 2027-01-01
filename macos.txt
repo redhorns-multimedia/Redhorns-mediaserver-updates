@@ -1,26 +1,22 @@
 redhorns-update 1
 platform=macos
-version=1.9.4
+version=1.9.6
 date=2027-01-01
-url=https://github.com/redhorns-multimedia/Redhorns-mediaserver-updates/releases/download/macos-1.9.4/RedhornsMediaserver-1.9.4-macos-arm64.dmg
-size=81020680
-sha256=c47953bc97bf1346f6476f6fd93f04edbcd5a3c5b36bfa852b6889b243843aa2
+url=https://github.com/redhorns-multimedia/Redhorns-mediaserver-updates/releases/download/macos-1.9.6/RedhornsMediaserver-1.9.6-macos-arm64.dmg
+size=81180720
+sha256=2bb8e178bd98edff03d34736d97a079f7cf15c13be38694869b97dc598e817f5
 notes:
-# Redhorns Mediaserver 1.9.4
+# Redhorns Mediaserver 1.9.6
 
-*The installer was replaced on 2027-01-01. If you installed 1.9.4 before, download it again: the program does not offer it as an update.*
-
-- PowerPoint and Keynote files play as still slides. Keynote makes the slides in the background, as a PDF next to the file, so Keynote has to be installed on the Mac that makes them. Animations and films inside the slides do not play
-- SYNC and Collect show make missing slides and copy them, so the other computers need neither Keynote nor PowerPoint
-- Slides in a cluster: every computer shows the same slide. After a failure the main computer comes back on the slide the Backup shows, and only then goes LIVE
-- Hidden slides are skipped by next, previous, first and last. You can still go to one by its number
-- Cluster: opening a show on a main computer that came back after a failure no longer blacks out the Backup that runs the show
-- Cluster: small time differences between computers are evened out without a jump
-- Cluster: a Backup that has only just started gets the show right away
-- Cluster: answering the "Recover show" question on a Player or Backup no longer replaces the show it got from the main computer
-- PREVIEW: a clip that was changed with APPLY and then triggered again no longer starts from the beginning with the next APPLY + TAKE
-- The same fonts and symbols as on Windows
-- Selecting clips, layers and groups in the playout no longer rebuilds the whole grid, so it takes less work and memory
-- The master faders of playouts and groups follow values set by OSC, MIDI and links
+- New: Presenter View (P-VIEW), a clip for the speaker's monitor with the current slide, the next slide, the notes, a clock and the slide number. Add it from the Properties of a PowerPoint, Keynote or PDF clip: Add presenter view
+- The layout of a P-VIEW is free: move and resize its fields with the mouse or in the table, set font, colours and background (colour, gradient or picture), save your own presets
+- The presentation and its P-VIEW carry a badge in the same colour. Deleting, undoing and copying keep them together
+- P-VIEW in a cluster: every computer shows the same slide, notes and layout, also between macOS and Windows
+- PREVIEW: changes to a P-VIEW stay in the preview until TAKE
+- Cluster: a Backup that runs the show keeps the slides on air when the main computer comes back with an older save of the show
+- Keynote also opens PowerPoint and Keynote files that came from another computer, without the message that the file cannot be imported
+- Making slides no longer fails while Keynote presents the same file, and it never closes a presentation you have open in Keynote
+- On the Mac, notes come from PowerPoint files. Notes from Keynote files are not shown yet. Slides are still pictures, without animations and films
+- A show with a P-VIEW opened in an older version shows an empty clip in its place. Saving it there removes the P-VIEW
 - All computers of a cluster need the same version
-signature=wQ48RMXDi6rStj+1eFQ7d8Al14tkOb3ukLUp8SjMnmALPAU6T/8e1hjpbo6QOd5NEeXRN60Jk8onfjqHKrNDkQ==
+signature=cXZpZb1xFHAa2WeuuPq+qsGZsTn9Sz3bQgtsIjReVSC+zWDK5p8HpBlSiY1zJSve6gJAGbGkH40aTDr4GXy2vQ==
