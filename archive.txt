@@ -1,4 +1,28 @@
 redhorns-update 1
+platform=windows
+version=1.9.3
+date=2027-01-01
+url=https://github.com/redhorns-multimedia/Redhorns-mediaserver-updates/releases/download/windows-1.9.3/RedhornsMediaserver-1.9.3-x64.msi
+size=304063797
+sha256=a8e3c888413128fa0b947c2de9f94405685a9a446a56443c5bc6e4cd1cd634ba
+notes:
+Najważniejsze zmiany od wersji 1.8.5:
+
+- Tryb PREVIEW: show gra dalej na wyjściach, a Ty układasz pliki, warstwy i efekty na kopii, którą widać tylko w viewporcie. APPLY + TAKE przenosi zmiany i od razu je odpala, APPLY tylko przenosi, DISCARD odrzuca
+- Small files: lekkie kopie dużych filmów, których używa tylko podgląd
+- Listen: odsłuch podglądu na słuchawkach. Urządzenie wybiera się w Settings → Audio → PREVIEW (HEADPHONES)
+- HAP i DXV rozpakowują się szybciej, więc słabsze komputery zagrają więcej warstw naraz
+- Filmy 8K i 16K w jednym pliku HAP albo DXV. Taki plik wymaga szybkiego dysku NVMe: od ok. 600 MB/s do ok. 1,5 GB/s
+- Plakietka z nazwą kodeka na miniaturze każdego filmu, który nie jest w HAP ani DXV. Prawy klik na klipie → Convert to HAP / DXV… otwiera Media Manager z tym plikiem
+- Uwaga: filmy 8K i większe w innym kodeku niż HAP / DXV czekają na konwersję i do tego czasu nie grają, także w starszych show. Szerokie paski LED o małej wysokości (np. 7680×1080) grają jak dotąd
+- Outliner: slice'y wybiera się na klipie, dla każdego mappingu osobno. Scaling = Custom zmienia rozmiar obrysu. W starszych show wybór z outlinera przechodzi na jego klipy
+- Do 8 wyjść MVR, a na każdym czasy klipów z maksymalnie 4 warstw
+- Poprawki poziomych pasów, które skakały w dolnej części obrazu na wyjściach
+- Konwersja plików zachowuje kolory. Pliki HD przekonwertowane wcześniej mają lekko przesunięte kolory, w razie potrzeby przekonwertuj je ponownie
+- Pliki HD z przezroczystością (np. ProRes 4444) mają teraz właściwe kolory, więc mogą wyglądać trochę inaczej niż dotąd
+- Wszystkie komputery w klastrze muszą mieć tę samą wersję programu
+signature=XTu/Qr+GpDLsG7mML+dzCFl1vkL46txdQunt0rD7jbTXSeYXJLOVZ96Us8D6Y6aCz8kvrQoYYnrUyS1rbsejFg==
+redhorns-update 1
 platform=macos
 version=1.8.5
 date=2026-12-31
