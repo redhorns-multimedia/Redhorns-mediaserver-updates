@@ -1,24 +1,27 @@
 redhorns-update 1
 platform=windows
-version=1.9.3
+version=1.9.4
 date=2027-01-01
-url=https://github.com/redhorns-multimedia/Redhorns-mediaserver-updates/releases/download/windows-1.9.3/RedhornsMediaserver-1.9.3-x64.msi
-size=304063797
-sha256=a8e3c888413128fa0b947c2de9f94405685a9a446a56443c5bc6e4cd1cd634ba
+url=https://github.com/redhorns-multimedia/Redhorns-mediaserver-updates/releases/download/windows-1.9.4/RedhornsMediaserver-1.9.4-x64.msi
+size=305055235
+sha256=d0c96b1bd4b7d516c017e4cd5eb636ad6d7dddbb5bf34c931ba0ce0161d42b9f
 notes:
-Najważniejsze zmiany od wersji 1.8.5:
-
-- Tryb PREVIEW: show gra dalej na wyjściach, a Ty układasz pliki, warstwy i efekty na kopii, którą widać tylko w viewporcie. APPLY + TAKE przenosi zmiany i od razu je odpala, APPLY tylko przenosi, DISCARD odrzuca
-- Small files: lekkie kopie dużych filmów, których używa tylko podgląd
-- Listen: odsłuch podglądu na słuchawkach. Urządzenie wybiera się w Settings → Audio → PREVIEW (HEADPHONES)
-- HAP i DXV rozpakowują się szybciej, więc słabsze komputery zagrają więcej warstw naraz
-- Filmy 8K i 16K w jednym pliku HAP albo DXV. Taki plik wymaga szybkiego dysku NVMe: od ok. 600 MB/s do ok. 1,5 GB/s
-- Plakietka z nazwą kodeka na miniaturze każdego filmu, który nie jest w HAP ani DXV. Prawy klik na klipie → Convert to HAP / DXV… otwiera Media Manager z tym plikiem
-- Uwaga: filmy 8K i większe w innym kodeku niż HAP / DXV czekają na konwersję i do tego czasu nie grają, także w starszych show. Szerokie paski LED o małej wysokości (np. 7680×1080) grają jak dotąd
-- Outliner: slice'y wybiera się na klipie, dla każdego mappingu osobno. Scaling = Custom zmienia rozmiar obrysu. W starszych show wybór z outlinera przechodzi na jego klipy
-- Do 8 wyjść MVR, a na każdym czasy klipów z maksymalnie 4 warstw
-- Poprawki poziomych pasów, które skakały w dolnej części obrazu na wyjściach
-- Konwersja plików zachowuje kolory. Pliki HD przekonwertowane wcześniej mają lekko przesunięte kolory, w razie potrzeby przekonwertuj je ponownie
-- Pliki HD z przezroczystością (np. ProRes 4444) mają teraz właściwe kolory, więc mogą wyglądać trochę inaczej niż dotąd
+- Dźwięk: koniec trzasków przy zapętlaniu klipu i przy drobnych różnicach między zegarem karty dźwiękowej a obrazem
+- Klaster: otwarcie albo założenie show na głównym komputerze, który wrócił po awarii, nie gasi już Backupu prowadzącego pokaz. Na Playerach i Backupie poprzedni obraz może przez to zostać do ok. 2 sekund dłużej
+- Klaster: Backup, który po awarii wstał w kilka sekund, od razu dostaje show z głównego komputera
+- Klaster: klipy i timeline na wszystkich komputerach są teraz równo co do ułamka klatki. Małe przesunięcie znika samo w kilka do kilkunastu sekund, bez przeskoku, bo klip gra przez chwilę odrobinę szybciej albo wolniej (do 5%, a z dźwiękiem do 1%)
+- Klaster: po powrocie komputera do gry wyrównują się także bardzo krótkie pętle
+- Wszystkie komunikaty i pytania programu mają teraz ten sam wygląd i czcionkę. Kilka z nich otwierało się jako jasne okno systemowe
+- Gdy główny komputer wraca po awarii, przechodzi na slajd, na którym jest Backup; prezentacja na ekranie nie wraca już na początek. Wyjścia włącza dopiero na tym slajdzie
+- Ikony i znaki w oknach są z czcionek wbudowanych w program, tych samych co na macOS, więc wyglądają tak samo na każdym komputerze
+- Poprawione ucięte napisy w oknie SRT, w kalibracji projektora i w Settings → User
+- Prezentacje na komputerach bez PowerPointa: SYNC i Collect show zapisują obok prezentacji jej slajdy (plik …slides.pdf) i przesyłają je razem z nią. Komputer bez PowerPointa pokazuje je jako nieruchome slajdy, bez animacji i dźwięku
+- Pliki Keynote (.key) można dodać jako prezentację. Ich slajdy muszą powstać na Macu z Keynote, a Windows pokazuje je tak samo jako nieruchome slajdy
+- Klaster: zmiana slajdu dociera teraz także do Playerów (dotąd tylko do Backupu). Nieruchome slajdy idą za numerem slajdu z głównego komputera, więc animacje w PowerPoincie ich nie rozjeżdżają
+- Nieruchome slajdy: następny i poprzedni pomijają slajdy ukryte w PowerPoincie albo Keynote. Na ukryty można wejść, podając jego numer
+- Klaster: gdy prowadzi komputer z nieruchomymi slajdami, PowerPoint na drugim komputerze przechodzi po ok. 1 sekundzie na ten sam slajd
+- Podgląd w klastrze: po APPLY + TAKE Backup pokazuje od razu zmieniony klip. Wcześniej przez ok. 0,1 sekundy było widać jego stary wygląd
+- Podgląd: klip, który po APPLY trzymał stary obraz i został odpalony na nowo, gra dalej przy następnym APPLY + TAKE swojej kolumny. Wcześniej startował od początku
+- Klaster Windows z macOS: sprawdzony na dwóch komputerach w jednej sieci, w obie strony
 - Wszystkie komputery w klastrze muszą mieć tę samą wersję programu
-signature=XTu/Qr+GpDLsG7mML+dzCFl1vkL46txdQunt0rD7jbTXSeYXJLOVZ96Us8D6Y6aCz8kvrQoYYnrUyS1rbsejFg==
+signature=GNTyW0xYPPjLaJ9bJNPkOAmABL7pZ40KgA5jg+NEMbl6vocMYD/fGtXIBerauV0aNsXq/VRnQavoGXVzogXnrQ==
