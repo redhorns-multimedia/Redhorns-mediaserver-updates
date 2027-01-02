@@ -1,4 +1,20 @@
 redhorns-update 1
+platform=windows
+version=1.9.8
+date=2027-01-02
+url=https://github.com/redhorns-multimedia/Redhorns-mediaserver-updates/releases/download/windows-1.9.8/RedhornsMediaserver-1.9.8-x64.msi
+size=305251843
+sha256=11123b54b6f534780382969fd0450f660e48736a3af74f18c61d4811f3773eab
+notes:
+- Zgłaszanie błędów: Settings → Report a problem… otwiera okno, w którym opisujesz, co się stało. Zgłoszenie razem z logiem programu idzie mailem do twórców, a Ty dostajesz jego numer
+- Przed wysłaniem można zobaczyć, co jest w zgłoszeniu. Nazwa użytkownika, hasła i klucze streamów są z logu usuwane, a dołączenie logu można wyłączyć
+- Komputer bez internetu: zgłoszenie można zapisać do pliku i wysłać z innego komputera
+- Klaster: aktualizacja komputerów z Producera obejmuje teraz także komputery Mac bez internetu. Producer na Windows pobiera i rozdaje instalatory dla Windows i macOS
+- Mac po aktualizacji może zapytać o dostęp do folderu Dokumenty. Ktoś musi to wtedy potwierdzić na miejscu
+- Prezentacje: gdy na jednym komputerze działały dwa programy Redhorns z tą samą prezentacją, mogło zabraknąć slajdu. Poprawione
+- Wszystkie komputery w klastrze muszą mieć tę samą wersję programu
+signature=GM0VJSYq3vOinYfLGvaeelU5nxySR0FGQ5upqjQmn/oKxxrawukGlg4auFjHYhqcqBYIFXz0lSuVKtDU1r/Zaw==
+redhorns-update 1
 platform=macos
 version=1.9.7
 date=2027-01-02
