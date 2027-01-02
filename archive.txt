@@ -1,4 +1,18 @@
 redhorns-update 1
+platform=windows
+version=1.9.7
+date=2027-01-02
+url=https://github.com/redhorns-multimedia/Redhorns-mediaserver-updates/releases/download/windows-1.9.7/RedhornsMediaserver-1.9.7-x64.msi
+size=305214979
+sha256=11aeaea35b94d89511d6561f28712d254a040b533087acf9d9a4a4f460a31b63
+notes:
+- P-VIEW pokazuje też notatki z prezentacji Keynote. Przychodzą z Maca razem ze slajdami przez SYNC albo Collect show, a po zmianie notatek otwarty P-VIEW sam się odświeża
+- Slajdy Keynote zrobione we wcześniejszej wersji nie mają notatek. Żeby się pojawiły, zrób slajdy jeszcze raz na Macu z wersją 1.9.7
+- PDF i slajdy prezentacji: program nie trzyma już pliku otwartego po przygotowaniu slajdów, więc inny program może zapisać jego nową wersję w tym samym miejscu
+- Pusty klip (Blank): poprawiony opis. Nic nie jest rysowane, a warstwy pod spodem zostają widoczne
+- Wszystkie komputery w klastrze muszą mieć tę samą wersję programu
+signature=Z1ejRsffsa6ribF158/jNT9y3guzD+AlksyMRX2un1YR4nTJbcdzXn0uGIi0ox6BhQz5PSXRMLTtwzASTanrJw==
+redhorns-update 1
 platform=macos
 version=1.9.6
 date=2027-01-01
