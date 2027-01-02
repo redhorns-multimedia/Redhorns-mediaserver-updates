@@ -1,15 +1,17 @@
 redhorns-update 1
 platform=macos
-version=1.9.7
+version=1.9.8
 date=2027-01-02
-url=https://github.com/redhorns-multimedia/Redhorns-mediaserver-updates/releases/download/macos-1.9.7/RedhornsMediaserver-1.9.7-macos-arm64.dmg
-size=81204293
-sha256=2f34479d663f46448215c5fff0405cf2fa91a9b10dc635072909c82171c68131
+url=https://github.com/redhorns-multimedia/Redhorns-mediaserver-updates/releases/download/macos-1.9.8/RedhornsMediaserver-1.9.8-macos-arm64.dmg
+size=81233593
+sha256=f8df39659f02c8fa4e2f4115aec6780dc09619a4a51161b7c8a2f1915e4414d8
 notes:
-# Redhorns Mediaserver 1.9.7
+# Redhorns Mediaserver 1.9.8
 
-- Presenter View (P-VIEW) shows the speaker notes of Keynote presentations (.key). The notes are kept with the slides, so SYNC takes them to the other computers of a cluster, also to Windows
-- Slides made with 1.9.6 or earlier have no notes yet: press Make slides once
-- A Blank source draws nothing, like CLEAR and like on Windows: the layers below stay visible, and it is black where nothing plays below. Before, it covered them with black. Effects on a Blank clip have nothing to work on; use a generator for a coloured background
+- Report a problem: Settings → Report a problem… opens a window where you describe what happened. The report goes by e-mail to the makers together with the program log, and you get its number
+- "Show what is sent" shows the whole report first. Your user name, passwords and stream keys are taken out of the log, and the log can be left out
+- Without internet the report can be saved to a file and sent from another computer
+- Cluster: a Mac that is the Producer now gets and hands out the installers for macOS and Windows, so the other computers need no internet for the update
+- After an update macOS may ask again for access to the Documents folder. Somebody has to answer at that Mac
 - All computers of a cluster need the same version
-signature=aAh+Ahn2yIoVYkFv94V1r3lgSYtjeWjDhCYOXlj8iPi3pCqn7MsDcpdhMEZhA4yD0psZYmqAX6vKB4K49XQJuQ==
+signature=8tKykl5kaA6lrV8Tb2Zu3qbwGoxrn9AntlnQdE55oIe1sfDPNMkG2MSJxpkazicHnJdlca3I9Zxl4Abu1qp0Jg==
