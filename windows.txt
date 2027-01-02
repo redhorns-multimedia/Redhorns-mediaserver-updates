@@ -1,14 +1,16 @@
 redhorns-update 1
 platform=windows
-version=1.9.7
+version=1.9.8
 date=2027-01-02
-url=https://github.com/redhorns-multimedia/Redhorns-mediaserver-updates/releases/download/windows-1.9.7/RedhornsMediaserver-1.9.7-x64.msi
-size=305214979
-sha256=11aeaea35b94d89511d6561f28712d254a040b533087acf9d9a4a4f460a31b63
+url=https://github.com/redhorns-multimedia/Redhorns-mediaserver-updates/releases/download/windows-1.9.8/RedhornsMediaserver-1.9.8-x64.msi
+size=305251843
+sha256=11123b54b6f534780382969fd0450f660e48736a3af74f18c61d4811f3773eab
 notes:
-- P-VIEW pokazuje też notatki z prezentacji Keynote. Przychodzą z Maca razem ze slajdami przez SYNC albo Collect show, a po zmianie notatek otwarty P-VIEW sam się odświeża
-- Slajdy Keynote zrobione we wcześniejszej wersji nie mają notatek. Żeby się pojawiły, zrób slajdy jeszcze raz na Macu z wersją 1.9.7
-- PDF i slajdy prezentacji: program nie trzyma już pliku otwartego po przygotowaniu slajdów, więc inny program może zapisać jego nową wersję w tym samym miejscu
-- Pusty klip (Blank): poprawiony opis. Nic nie jest rysowane, a warstwy pod spodem zostają widoczne
+- Zgłaszanie błędów: Settings → Report a problem… otwiera okno, w którym opisujesz, co się stało. Zgłoszenie razem z logiem programu idzie mailem do twórców, a Ty dostajesz jego numer
+- Przed wysłaniem można zobaczyć, co jest w zgłoszeniu. Nazwa użytkownika, hasła i klucze streamów są z logu usuwane, a dołączenie logu można wyłączyć
+- Komputer bez internetu: zgłoszenie można zapisać do pliku i wysłać z innego komputera
+- Klaster: aktualizacja komputerów z Producera obejmuje teraz także komputery Mac bez internetu. Producer na Windows pobiera i rozdaje instalatory dla Windows i macOS
+- Mac po aktualizacji może zapytać o dostęp do folderu Dokumenty. Ktoś musi to wtedy potwierdzić na miejscu
+- Prezentacje: gdy na jednym komputerze działały dwa programy Redhorns z tą samą prezentacją, mogło zabraknąć slajdu. Poprawione
 - Wszystkie komputery w klastrze muszą mieć tę samą wersję programu
-signature=Z1ejRsffsa6ribF158/jNT9y3guzD+AlksyMRX2un1YR4nTJbcdzXn0uGIi0ox6BhQz5PSXRMLTtwzASTanrJw==
+signature=GM0VJSYq3vOinYfLGvaeelU5nxySR0FGQ5upqjQmn/oKxxrawukGlg4auFjHYhqcqBYIFXz0lSuVKtDU1r/Zaw==
