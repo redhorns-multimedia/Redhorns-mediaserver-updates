@@ -65,6 +65,15 @@ def site():
         except Exception as e: say(False, f"site: {name or '/'}: {e}")
 
 
+def report():
+    """The only program of the site: it answers, and its settings and counter are not served."""
+    for name, code in (("report/report.php", 405), ("report/config.php", 403), ("report/counter.json", 403)):
+        try: get(urllib.parse.urljoin(SITE, name)); got = 200
+        except urllib.error.HTTPError as e: got = e.code
+        except Exception as e: got = e
+        say(got == code, f"reports: {name}: {got}")
+
+
 def archive(files):
     try: text = get(f"https://raw.githubusercontent.com/{REPO}/main/archive.txt")[2].replace(b"\r\n", b"\n")
     except Exception as e: return say(False, f"archive: {e}")
@@ -103,13 +112,14 @@ if "--zapisz" in sys.argv:
     for d, _, names in os.walk(root):
         for n in names:
             rel = os.path.relpath(os.path.join(d, n), root).replace("\\", "/")
-            if n.startswith("."): continue
+            if n.startswith(".") or n.endswith(".php"): continue   # programs answer, their text cannot be compared
             sha = hashlib.sha256(open(os.path.join(d, n), "rb").read()).hexdigest()
             rows.append((rel, sha))
             if n == "index.html": rows.append((rel[:-10], sha))
     with open(LIST, "w", encoding="utf-8", newline="\n") as f: f.writelines(f"{s}  {r}\n" for r, s in sorted(rows))
     print(len(rows), "entries"); sys.exit()
 site()
+report()
 for p in ("windows", "macos", "manual-en", "manual-pl"): version(p, "--pliki" in sys.argv)
 archive("--pliki" in sys.argv)
 if bad: sys.exit(f"{len(bad)} problem(s)")
