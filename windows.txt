@@ -1,22 +1,14 @@
 redhorns-update 1
 platform=windows
-version=1.9.6
-date=2027-01-01
-url=https://github.com/redhorns-multimedia/Redhorns-mediaserver-updates/releases/download/windows-1.9.6/RedhornsMediaserver-1.9.6-x64.msi
-size=305219075
-sha256=329f66702d179234912d18c5d4c9bb1f46bd5b7cedc29903e77987d6a4fcc90f
+version=1.9.7
+date=2027-01-02
+url=https://github.com/redhorns-multimedia/Redhorns-mediaserver-updates/releases/download/windows-1.9.7/RedhornsMediaserver-1.9.7-x64.msi
+size=305214979
+sha256=11aeaea35b94d89511d6561f28712d254a040b533087acf9d9a4a4f460a31b63
 notes:
-- Widok prezentera (P-VIEW): do prezentacji PowerPoint, PDF albo Keynote dodasz klip na monitor prezentera. Pokazuje bieżący i następny slajd, notatki, zegar i numer slajdu. Przycisk Add presenter view jest we właściwościach prezentacji i w menu kafelka
-- P-VIEW jest zwykłym klipem na dowolnej warstwie i sam idzie za slajdem swojej prezentacji. Przy PowerPoincie na żywo bieżący slajd pokazuje też kroki animacji, a następny slajd jest nieruchomym obrazem
-- Plakietki PPT, PDF, KEY i P-VIEW w tym samym kolorze pokazują, co do czego należy. Każda prezentacja sama dostaje inny kolor, można go zmienić ręcznie. Kropka oznacza prezentację, którą steruje pilot
-- Pola P-VIEW można wyłączać, przesuwać i skalować myszą albo liczbami w procentach. Tłem jest kolor, gradient albo obraz, a SYNC i Collect show kopiują też ten obraz
-- Presety układu P-VIEW: cztery gotowe i własne, preset dla nowych P-VIEW oraz użycie presetu na kilku klipach naraz
-- Usunięcie prezentacji usuwa też jej P-VIEW, a jedno Ctrl+Z przywraca wszystko
-- Notatki pochodzą z plików PowerPoint. Notatki z Keynote nie są jeszcze pokazywane
-- PowerPoint na żywo: slajd nie ma już czarnych, zaokrąglonych rogów na wyjściu (Windows 11)
-- Klaster: gdy główny komputer wraca po awarii ze starszą wersją show, Backup nie gasi już prezentacji, która w tej wersji ma inny tryb (na żywo albo nieruchome slajdy)
-- PowerPoint na żywo: zapisanie slajdów prezentacji (SYNC, Collect show, nowy P-VIEW) nie zamyka już jej pokazu, otwartego w tym samym czasie
-- P-VIEW w klastrze: sprawdzony na dwóch komputerach, Windows i macOS, w obie strony
-- Show z P-VIEW otwarte w starszej wersji programu pokazuje w tym miejscu pusty klip. Zapisanie go w starszej wersji usuwa P-VIEW
+- P-VIEW pokazuje też notatki z prezentacji Keynote. Przychodzą z Maca razem ze slajdami przez SYNC albo Collect show, a po zmianie notatek otwarty P-VIEW sam się odświeża
+- Slajdy Keynote zrobione we wcześniejszej wersji nie mają notatek. Żeby się pojawiły, zrób slajdy jeszcze raz na Macu z wersją 1.9.7
+- PDF i slajdy prezentacji: program nie trzyma już pliku otwartego po przygotowaniu slajdów, więc inny program może zapisać jego nową wersję w tym samym miejscu
+- Pusty klip (Blank): poprawiony opis. Nic nie jest rysowane, a warstwy pod spodem zostają widoczne
 - Wszystkie komputery w klastrze muszą mieć tę samą wersję programu
-signature=gGdD4F2+65bt3idTPyikaEZFcm9WNaAlemdRiF45mFMcmOcaJibWE/PVLo1LAuq6Tcv7S2/i+TrK0rrLX048Wg==
+signature=Z1ejRsffsa6ribF158/jNT9y3guzD+AlksyMRX2un1YR4nTJbcdzXn0uGIi0ox6BhQz5PSXRMLTtwzASTanrJw==
