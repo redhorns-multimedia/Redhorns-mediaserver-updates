@@ -1,4 +1,19 @@
 redhorns-update 1
+platform=macos
+version=1.9.7
+date=2027-01-02
+url=https://github.com/redhorns-multimedia/Redhorns-mediaserver-updates/releases/download/macos-1.9.7/RedhornsMediaserver-1.9.7-macos-arm64.dmg
+size=81204293
+sha256=2f34479d663f46448215c5fff0405cf2fa91a9b10dc635072909c82171c68131
+notes:
+# Redhorns Mediaserver 1.9.7
+
+- Presenter View (P-VIEW) shows the speaker notes of Keynote presentations (.key). The notes are kept with the slides, so SYNC takes them to the other computers of a cluster, also to Windows
+- Slides made with 1.9.6 or earlier have no notes yet: press Make slides once
+- A Blank source draws nothing, like CLEAR and like on Windows: the layers below stay visible, and it is black where nothing plays below. Before, it covered them with black. Effects on a Blank clip have nothing to work on; use a generator for a coloured background
+- All computers of a cluster need the same version
+signature=aAh+Ahn2yIoVYkFv94V1r3lgSYtjeWjDhCYOXlj8iPi3pCqn7MsDcpdhMEZhA4yD0psZYmqAX6vKB4K49XQJuQ==
+redhorns-update 1
 platform=windows
 version=1.9.7
 date=2027-01-02
