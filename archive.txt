@@ -1,4 +1,21 @@
 redhorns-update 1
+platform=macos
+version=1.9.8
+date=2027-01-02
+url=https://github.com/redhorns-multimedia/Redhorns-mediaserver-updates/releases/download/macos-1.9.8/RedhornsMediaserver-1.9.8-macos-arm64.dmg
+size=81233593
+sha256=f8df39659f02c8fa4e2f4115aec6780dc09619a4a51161b7c8a2f1915e4414d8
+notes:
+# Redhorns Mediaserver 1.9.8
+
+- Report a problem: Settings → Report a problem… opens a window where you describe what happened. The report goes by e-mail to the makers together with the program log, and you get its number
+- "Show what is sent" shows the whole report first. Your user name, passwords and stream keys are taken out of the log, and the log can be left out
+- Without internet the report can be saved to a file and sent from another computer
+- Cluster: a Mac that is the Producer now gets and hands out the installers for macOS and Windows, so the other computers need no internet for the update
+- After an update macOS may ask again for access to the Documents folder. Somebody has to answer at that Mac
+- All computers of a cluster need the same version
+signature=8tKykl5kaA6lrV8Tb2Zu3qbwGoxrn9AntlnQdE55oIe1sfDPNMkG2MSJxpkazicHnJdlca3I9Zxl4Abu1qp0Jg==
+redhorns-update 1
 platform=windows
 version=1.9.8
 date=2027-01-02
